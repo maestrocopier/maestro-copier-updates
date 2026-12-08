@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:04.350 --> 00:00:06.810
+After checkout, download Maestro Setup.
+
+00:00:07.550 --> 00:00:10.310
+Close NinjaTrader, then open the downloaded file.
+
+00:00:10.890 --> 00:00:15.230
+If Windows shows the blue warning, confirm you're opening the file you just downloaded
+
+00:00:15.230 --> 00:00:15.930
+from Maestro.
+
+00:00:16.510 --> 00:00:19.070
+Choose More Info, then Run Anyway.
+
+00:00:19.710 --> 00:00:20.450
+Click Install.
+
+00:00:21.110 --> 00:00:23.350
+When setup finishes, open NinjaTrader.
+
+00:00:23.810 --> 00:00:28.030
+If NinjaTrader asks you to authorize Maestro Copier add -on, click Yes.
+
+00:00:28.550 --> 00:00:33.130
+If the copier doesn't open automatically, choose New, then Maestro Copier.
+
+00:00:33.130 --> 00:00:37.470
+Open Options, paste your license key, and click Save Key.
+
+00:00:38.130 --> 00:00:39.470
+Start with Simulation Accounts.
+
+00:00:40.090 --> 00:00:44.230
+When your setup is ready, ticking a follower enables copying to that account right
+
+00:00:44.230 --> 00:00:44.650
+away.
+
+00:00:45.150 --> 00:00:47.570
+Check the copying line before placing a trade.
+

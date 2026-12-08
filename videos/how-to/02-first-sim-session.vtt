@@ -1,0 +1,53 @@
+WEBVTT
+
+00:00:04.350 --> 00:00:05.930
+Trying Maestro for the first time?
+
+00:00:06.390 --> 00:00:08.130
+Use simulation accounts only.
+
+00:00:08.770 --> 00:00:12.110
+Pick your SIM leader and make sure the leader and follower are connected.
+
+00:00:12.750 --> 00:00:15.050
+Leave the follower unticked while you set up.
+
+00:00:15.590 --> 00:00:18.070
+In NinjaTrader, open Positions and Orders.
+
+00:00:18.690 --> 00:00:21.410
+Both accounts should be flat with no orders working.
+
+00:00:22.070 --> 00:00:24.690
+Back in Maestro, open Settings on the follower.
+
+00:00:25.270 --> 00:00:28.150
+Check its contract, size, and ATM setup.
+
+00:00:28.750 --> 00:00:29.410
+Close Settings.
+
+00:00:30.070 --> 00:00:32.190
+Tick that one SIM follower when you're ready.
+
+00:00:32.190 --> 00:00:35.830
+Ticking it enables copying right away when the setup is ready.
+
+00:00:36.310 --> 00:00:38.090
+Confirm the window says Copying.
+
+00:00:38.590 --> 00:00:40.570
+Then, place a test trade on the SIM leader.
+
+00:00:41.210 --> 00:00:45.050
+Check the position, stop, and target for each account in NinjaTrader.
+
+00:00:45.650 --> 00:00:47.530
+When you're done, close the test trade.
+
+00:00:48.090 --> 00:00:51.150
+Verify both accounts are flat and have no working orders.
+
+00:00:51.570 --> 00:00:52.930
+Then, untick the follower.
+

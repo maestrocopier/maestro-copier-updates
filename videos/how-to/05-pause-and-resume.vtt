@@ -1,0 +1,41 @@
+WEBVTT
+
+00:00:04.350 --> 00:00:06.370
+Want to leave one follower out for a while?
+
+00:00:07.030 --> 00:00:09.130
+Pick it in the follower box and press pause.
+
+00:00:09.830 --> 00:00:12.270
+It won't take a new copied trade while paused.
+
+00:00:12.870 --> 00:00:15.250
+An existing copied trade can still be managed.
+
+00:00:15.770 --> 00:00:17.150
+Pause does not close it.
+
+00:00:17.730 --> 00:00:19.130
+When you're ready, press resume.
+
+00:00:19.750 --> 00:00:21.770
+The follower is available for a new trade.
+
+00:00:22.370 --> 00:00:25.230
+Check its row and the copying line to see whether it's active.
+
+00:00:25.750 --> 00:00:30.850
+If you see different, blocked, or disconnected, check the account in NinjaTrader and read
+
+00:00:30.850 --> 00:00:31.610
+Maestro's message.
+
+00:00:32.170 --> 00:00:37.770
+Before using Clear Fault, verify the affected account is connected, flat, and has no working
+
+00:00:37.770 --> 00:00:38.210
+orders.
+
+00:00:38.690 --> 00:00:41.510
+Follow the message if Maestro still refuses to clear it.
+

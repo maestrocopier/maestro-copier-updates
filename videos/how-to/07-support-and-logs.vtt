@@ -1,0 +1,41 @@
+WEBVTT
+
+00:00:04.350 --> 00:00:05.630
+Something doesn't look right?
+
+00:00:06.150 --> 00:00:09.750
+First, check your open positions and working orders in NinjaTrader.
+
+00:00:10.310 --> 00:00:12.550
+A support report doesn't close anything.
+
+00:00:13.170 --> 00:00:17.010
+Write down the version from the title bar, the time, the account, and the
+
+00:00:17.010 --> 00:00:17.890
+exact message.
+
+00:00:18.490 --> 00:00:21.050
+Press Bigger Log to read the copier messages.
+
+00:00:21.770 --> 00:00:25.130
+Use NinjaTrader to verify the actual positions and orders.
+
+00:00:25.710 --> 00:00:28.810
+In your NinjaTrader data folder, open Maestro Copier.
+
+00:00:29.290 --> 00:00:31.610
+The dated copier log is in Logs.
+
+00:00:31.610 --> 00:00:35.610
+The dated order trace CSV is in the Maestro Copier folder.
+
+00:00:36.210 --> 00:00:40.390
+Send the files for that day, a screenshot with private details covered, and a
+
+00:00:40.390 --> 00:00:41.730
+short description of what happened.
+
+00:00:42.250 --> 00:00:44.310
+Keep your license key and settings private.
+

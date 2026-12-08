@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00:04.350 --> 00:00:07.250
+Want a follower account to trade a different size than your leader?
+
+00:00:07.910 --> 00:00:09.770
+Press Settings on the follower's row.
+
+00:00:10.490 --> 00:00:13.750
+Size x Leader copies a multiple of the leader's quantity.
+
+00:00:14.450 --> 00:00:16.470
+One means the same number of contracts.
+
+00:00:17.030 --> 00:00:18.430
+0.5 means half.
+
+00:00:19.090 --> 00:00:23.390
+Maestro rounds down, so at half size, three contracts become one.
+
+00:00:23.770 --> 00:00:27.230
+If the result rounds down to zero, that follower skips the trade.
+
+00:00:27.890 --> 00:00:29.970
+Fixed Contracts uses the number you enter.
+
+00:00:30.630 --> 00:00:33.170
+Max Contracts sets a ceiling for this follower.
+
+00:00:33.170 --> 00:00:35.130
+Leave it empty for no limit.
+
+00:00:35.770 --> 00:00:37.490
+Trade As picks the contract.
+
+00:00:38.030 --> 00:00:41.730
+A micro has less exposure per contract than its full-size counterpart.
+
+00:00:42.410 --> 00:00:42.870
+Click Done.
+
+00:00:43.430 --> 00:00:44.630
+The row shows your choice.
+
+00:00:45.250 --> 00:00:48.690
+Check the follower's ATM setup and test in simulation first.
+

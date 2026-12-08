@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:04.350 --> 00:00:08.530
+A working stop or target can close all or part of a position when
+
+00:00:08.530 --> 00:00:09.010
+it fills.
+
+00:00:09.850 --> 00:00:12.170
+Check each account's working orders in NinjaTrader.
+
+00:00:12.910 --> 00:00:17.470
+To close a follower manually, select it in the Follower box and press Flatten.
+
+00:00:18.190 --> 00:00:20.630
+A confirmation shows which account will be affected.
+
+00:00:21.270 --> 00:00:26.430
+If you confirm, Maestro pauses that follower, requests a close for its open positions,
+
+00:00:26.790 --> 00:00:30.330
+and cancels its working orders across all instruments on that account.
+
+00:00:30.890 --> 00:00:36.170
+Flatten all stops copying first and requests the same close and cancellation on the
+
+00:00:36.170 --> 00:00:37.730
+accounts listed in the confirmation.
+
+00:00:38.490 --> 00:00:40.270
+Read the list before you confirm.
+
+00:00:40.890 --> 00:00:42.970
+Running strategies can still send orders.
+
+00:00:43.730 --> 00:00:46.530
+Pause is for withholding new trades from one follower.
+
+00:00:47.230 --> 00:00:49.390
+Use the close controls when you mean to exit.
+
+00:00:50.150 --> 00:00:54.470
+After any close, check each account's positions and working orders in NinjaTrader.
+

@@ -1,0 +1,53 @@
+WEBVTT
+
+00:00:04.350 --> 00:00:07.150
+Open options to review the follower safety settings.
+
+00:00:07.690 --> 00:00:09.310
+The flatten switches start off.
+
+00:00:09.810 --> 00:00:12.570
+Read each switch and its wait before turning it on.
+
+00:00:13.110 --> 00:00:17.250
+The blocked follower switch can request a close if the blocked follower still holds
+
+00:00:17.250 --> 00:00:19.110
+the copied contract after the wait.
+
+00:00:19.710 --> 00:00:23.950
+The opposite side switch can request a close if an eligible follower stays on
+
+00:00:23.950 --> 00:00:27.870
+the opposite side of the leader after the wait and no copier close is
+
+00:00:27.870 --> 00:00:28.150
+pending.
+
+00:00:28.730 --> 00:00:33.330
+The order error switch applies to qualifying order errors that leave a copied position
+
+00:00:33.330 --> 00:00:33.770
+open.
+
+00:00:33.770 --> 00:00:37.350
+These switches act on that contract in that follower account.
+
+00:00:37.890 --> 00:00:41.010
+A manual position on that same contract can be affected too.
+
+00:00:41.490 --> 00:00:43.770
+Check positions and orders after any alert.
+
+00:00:44.450 --> 00:00:48.810
+Options also has one voice for the group, stealth mode for the copier's close
+
+00:00:48.810 --> 00:00:52.450
+order name, and blocked follower email alerts through NinjaTrader.
+
+00:00:52.910 --> 00:00:56.850
+You can export or import follower settings or check for an update here.
+
+00:00:56.850 --> 00:01:00.730
+To enter a license, paste the key and click Save Key.
+
