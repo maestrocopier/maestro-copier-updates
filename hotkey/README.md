@@ -1,6 +1,6 @@
-# Maestro Hotkey r27 quick guide
+# Maestro Hotkey quick guide
 
-**The Hotkey trades the account you select in Chart Trader**, simulation or live. Try it on a simulation account (Sim101 or Playback101) first. On a live account it places real orders: the banner at the top of the chart always shows the account it will use. You get 14 days from first use on this computer under your Windows account. The free trial in this build stops arming after February 28, 2027. A licensed copy does not stop.
+**The Hotkey trades the account you select in Chart Trader**, simulation or live. Try it on a simulation account (Sim101 or Playback101) first. On a live account it places real orders: the banner at the top of the chart always shows the account it will use. You get 14 days from first use on this computer under your Windows account. You can start the free trial up to and including February 28, 2027, and you get the full 14 days whichever day you start. A licensed copy does not stop.
 
 1. **Install.** In NinjaTrader Control Center, choose **Tools → Import → NinjaScript Add-On** and import **MaestroHotkeyR27.zip** once.
 2. **Set up.** In the chart's **Indicators** dialog, add **Maestro Signal Bar Hotkey** once. Open **Chart Trader** and pick your account under **Account**. Configure your ATM under **ATM Strategy → Custom**, and save it as a named template. Select the saved name in **ATM Strategy** and verify the account and template in the Hotkey banner.
@@ -23,7 +23,6 @@
 | Waiting for the first trade of the new session | Wait for the chart to update, then try again. |
 | Hotkey could not check the order | Check Orders and Positions before trying again. |
 | Your 14-day free trial has ended | Buy the Hotkey at maestrocopier.com/products and type the email you paid with (see "After the 14 days" below). Either arm key can still disarm an existing arm. |
-| The computer's date changed | Set the computer date correctly and restart NinjaTrader. |
 | The trial record could not be read | A new 14-day free trial was started. |
 | The trial start could not be saved | The Hotkey can be used for this session. |
 
@@ -45,7 +44,7 @@
 | That is not valid | Type the email you paid with, or paste the whole license key we sent you, from MH1- to the last character. |
 | License accepted. It could not be saved on this computer yet | The Hotkey keeps trying to save it. If the message returns after a restart, enter the license again. |
 
-The trial record is kept in %LOCALAPPDATA%\Maestro\Hotkey\trial.txt for your Windows account.
+The trial record is kept in the folder %LOCALAPPDATA%\Maestro\Hotkey for your Windows account. Changing the computer clock or time zone does not add trial days. If the computer was wiped or reset during your trial and the Hotkey says the trial has ended, email support at maestrocopier.com/contact.
 
 **Updates.** When a newer version is on the website, the text at the top of your chart adds a line: "Update available: r27. Download it at maestrocopier.com/products." (with the new number). The Hotkey checks once each time NinjaTrader starts; it never downloads or installs anything by itself. Your license and your settings stay as they are when you update. One exception: if you had typed your purchase email in an older version and it had not unlocked yet, type the email once more after updating. In Control Center, use **Tools > Remove NinjaScript Assembly** to remove the old Hotkey assembly. Import the new ZIP, then fully exit and restart NinjaTrader so the old assembly is unloaded.
 
