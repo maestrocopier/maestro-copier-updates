@@ -1,5 +1,5 @@
 name: hotkey-licenses
-# Every few minutes: read paid Hotkey checkouts from Stripe and publish each buyer's license file.
+# Every few minutes: read paid Hotkey checkouts from Stripe (and copier buyers on Whop) and publish each buyer's license file.
 on:
   schedule:
     - cron: '*/5 * * * *'
@@ -20,6 +20,7 @@ jobs:
         env:
           STRIPE_KEY: ${{ secrets.STRIPE_KEY }}
           HOTKEY_LICENSE_KEY: ${{ secrets.HOTKEY_LICENSE_KEY }}
+          WHOP_PULL_TOKEN: ${{ secrets.WHOP_PULL_TOKEN }}
         run: ./tools/Publish-HotkeyLicenses.ps1
       - name: Publish new license files
         run: |

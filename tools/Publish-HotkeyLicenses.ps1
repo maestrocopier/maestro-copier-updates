@@ -3,13 +3,16 @@
 # Secrets come from the environment and are never written anywhere:
 #   STRIPE_KEY          a Stripe RESTRICTED key that can only READ Checkout Sessions
 #   HOTKEY_LICENSE_KEY  the license signing key, "D|X|Y" in base64 (ECDSA P-256)
+#   WHOP_PULL_TOKEN     optional: opens the Whop buyers' list on our own server
 # A license file is named by a hash of the buyer's email and encrypted with a key made from that email,
 # so the public folder shows neither who bought nor their keys; the Hotkey finds its file from the email typed in.
 param(
   [string]$OutDir = (Join-Path $PSScriptRoot '..\hotkey\licenses'),
   # The Hotkey's own link, and the Maestro Copier link: the copier is sold WITH the Hotkey, so a copier buyer's email unlocks the Hotkey too.
   [string[]]$PaymentLink = @('plink_1UdyzXQ4tCinVvg6Px2rqy6w', 'plink_1UVIukQ4tCinVvg6aDGW8y1h'),
-  [string]$SessionsFile = ''   # testing only: a JSON file shaped like Stripe's list response
+  [string]$SessionsFile = '',  # testing only: a JSON file shaped like Stripe's list response
+  # Copier buyers on Whop: our own server answers with the emails of finished Whop purchases (needs WHOP_PULL_TOKEN; without it nothing is asked).
+  [string]$WhopUrl = 'https://maestro-copier.maestro-handout.workers.dev/whop/hotkey-emails'
 )
 $ErrorActionPreference = 'Stop'
 # File name (bytes 0-31) and file key (bytes 32-63) come from the email through a deliberately slow function,
@@ -41,6 +44,16 @@ else {
   }
 }
 
+# 2. Copier buyers on Whop. Any failure here never stops the Stripe buyers above: it is tried again at the next run.
+$whopFailed = $false
+if ($env:WHOP_PULL_TOKEN) {
+  try {
+    $whop = Invoke-RestMethod -Uri $WhopUrl -Headers @{ Authorization = "Bearer $($env:WHOP_PULL_TOKEN)" } -Method Get -TimeoutSec 60
+    if ($null -eq $whop.PSObject.Properties['buyers']) { throw 'answer' }
+    $sessions += @($whop.buyers | Where-Object { $_ } | ForEach-Object { [pscustomobject]@{ payment_status = 'paid'; created = [long]$_.created; customer_details = [pscustomobject]@{ email = [string]$_.email } } })
+  } catch { $whopFailed = $true }
+}
+
 New-Item -ItemType Directory -Force $OutDir | Out-Null
 $made = 0; $skipped = 0
 foreach ($s in $sessions) {
@@ -62,5 +75,6 @@ foreach ($s in $sessions) {
 }
 $signer.Dispose()
 # The Actions log of this public repository is public: say nothing about how many sales there were or who bought.
+if ($whopFailed) { Write-Warning 'The Whop list could not be read this time.' }
 if ($skipped -gt 0) { Write-Warning 'A paid checkout had no usable email. Look in the Stripe dashboard.' }
 if ($SessionsFile) { "checkouts read: $($sessions.Count); new licenses written: $made" } else { 'done' }
